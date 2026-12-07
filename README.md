@@ -1,6 +1,7 @@
 # PRIMO-MINER
 Primo ARM Miner Auto Installer
 #######
+
 termux-setup-storage && \
 while [ ! -w /sdcard/Download ]; do sleep 2; done && \
 cd /sdcard/Download && \
